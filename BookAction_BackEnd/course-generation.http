@@ -1,0 +1,167 @@
+### BC PHE Course Generation — VS Code REST Client
+### Full teacher workflow: register → login → upload PDFs → generate → publish
+###
+### Usage: open in VS Code with REST Client extension (humao.rest-client)
+### Real PDFs: course content/Unit 6 - Relationships - Teaching Notes.pdf
+###             course content/Unit 6 - Relationships - Pre-Lesson Assessment.pdf
+
+@baseUrl = http://localhost:3000/api
+@email = teacher@example.com
+@password = Password123!
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 1. Register Teacher (skip if already registered)
+# ─────────────────────────────────────────────────────────────────────────────
+### 1. Register Teacher
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "password": "{{password}}",
+  "name": "Demo Teacher",
+  "role": "TEACHER"
+}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 2. Login → captures accessToken for subsequent requests
+# ─────────────────────────────────────────────────────────────────────────────
+### 2. Login
+# @name login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "password": "{{password}}"
+}
+
+###
+
+@token = {{login.response.body.data.accessToken}}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 3. Upload PDFs (slides required, quizzes optional)
+#    → Replace file paths with actual paths on your machine
+#    → Captures draftId from response
+# ─────────────────────────────────────────────────────────────────────────────
+### 3. Upload PDFs (slides + quizzes)
+# @name upload
+POST {{baseUrl}}/courses/upload
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="title"
+
+Unit 6 — Relationships
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="slides"; filename="Unit 6 - Relationships - Teaching Notes.pdf"
+Content-Type: application/pdf
+
+< ./course content/Unit 6 - Relationships - Teaching Notes.pdf
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="quizzes"; filename="Unit 6 - Relationships - Pre-Lesson Assessment.pdf"
+Content-Type: application/pdf
+
+< ./course content/Unit 6 - Relationships - Pre-Lesson Assessment.pdf
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+###
+
+@draftId = {{upload.response.body.draftId}}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 4. Generate Course Structure from PDFs
+#    Sends PDF pages as vision model input + structured system prompt
+#    → Expected response: { "status": "REVIEW", ... } with generated_json populated
+#    → May take 30–120 seconds depending on PDF size and vision model
+# ─────────────────────────────────────────────────────────────────────────────
+### 4. Generate Structure
+POST {{baseUrl}}/courses/{{draftId}}/generate
+Authorization: Bearer {{token}}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 5. List Drafts (verify status = REVIEW after generate)
+# ─────────────────────────────────────────────────────────────────────────────
+### 5. List Drafts
+GET {{baseUrl}}/courses/drafts
+Authorization: Bearer {{token}}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 6. Edit Draft (optional — modify generated_json before publishing)
+# ─────────────────────────────────────────────────────────────────────────────
+### 6. Edit Draft
+PUT {{baseUrl}}/courses/{{draftId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "edited_json": {
+    "title": "Unit 6 — Relationships (edited)",
+    "theme": {
+      "title": "Building Healthy Relationships",
+      "context": "Understanding how to form and maintain positive relationships",
+      "media_prompt": "Two teenagers talking respectfully in a school hallway, warm lighting"
+    },
+    "concepts": []
+  }
+}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 7. Generate Images
+#    NOTE: Requires a model that supports image generation.
+#    The default model (google/gemini-flash-1.5) is a text-only vision model
+#    and will return text instead of base64 image data.
+#    Set OPENROUTER_IMAGE_MODEL to an image-capable model (e.g. dall-e-3).
+#    → Expected: { "status": "IMAGES_READY", "images": { "theme": "...", ... } }
+# ─────────────────────────────────────────────────────────────────────────────
+### 7. Generate Images
+POST {{baseUrl}}/courses/{{draftId}}/generate-images
+Authorization: Bearer {{token}}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 8. Regenerate Single Image (optional)
+# ─────────────────────────────────────────────────────────────────────────────
+### 8. Regenerate Single Image
+POST {{baseUrl}}/courses/{{draftId}}/regenerate-image
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "imageKey": "theme",
+  "customPrompt": "Two diverse teenagers shaking hands in a sunlit park"
+}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 9. Publish Draft
+#    Accepts REVIEW or IMAGES_READY status.
+#    → 200 if from REVIEW (without images), 201 if from IMAGES_READY
+#    → Response: { "status": "PUBLISHED", "moduleId": <number> }
+# ─────────────────────────────────────────────────────────────────────────────
+### 9. Publish
+POST {{baseUrl}}/courses/{{draftId}}/publish
+Authorization: Bearer {{token}}
+
+###
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 10. Delete Draft (cleanup — only works on unpublished drafts)
+# ─────────────────────────────────────────────────────────────────────────────
+### 10. Delete Draft
+DELETE {{baseUrl}}/courses/{{draftId}}
+Authorization: Bearer {{token}}
+
+###

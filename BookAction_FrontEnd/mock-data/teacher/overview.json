@@ -1,0 +1,20 @@
+{
+  "totalStudents": 1,
+  "totalModules": 2,
+  "avgCompletionRate": 0.25,
+  "avgQuizScore": 0.89,
+  "moduleBreakdown": [
+    {
+      "moduleId": 1,
+      "title": "Communication and Boundaries",
+      "completionRate": 0.5,
+      "avgScore": 0.89
+    },
+    {
+      "moduleId": 2,
+      "title": "Healthy vs. Unhealthy Relationships",
+      "completionRate": 0,
+      "avgScore": null
+    }
+  ]
+}

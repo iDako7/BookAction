@@ -1,0 +1,15 @@
+{
+  "title": "Safety, Green Flags, and Red Flags",
+  "definition": "Healthy relationships feel emotionally and physically safe. Green flags are healthy signs of kindness and equality, while red flags warn of control, fear, or disrespect.",
+  "whyItWorks": "Knowing what safety, green flags, and red flags look like helps you notice patterns early so you can choose safe relationships and get support if something feels wrong.",
+  "tutorial": {
+    "goodExample": {
+      "story": "Emily feels safe telling Kai when something bothers her. He listens, stays calm, and works with her to solve problems. They respect each other's feelings, cheer for each other's wins, and share decisions fairly. Their relationship shows many green flags.",
+      "mediaUrl": "http://localhost:3000/media/default.png"
+    },
+    "badExample": {
+      "story": "Zoe feels scared when Ryan yells, blames her, and isolates her from friends. He acts possessive, refuses to take responsibility for hurtful actions, and Zoe feels she has to keep him calm. Even without physical harm, these red flags make the relationship unsafe.",
+      "mediaUrl": "http://localhost:3000/media/default.png"
+    }
+  }
+}

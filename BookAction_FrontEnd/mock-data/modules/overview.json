@@ -1,0 +1,52 @@
+{
+  "modules": [
+    {
+      "id": 1,
+      "title": "Communication and Boundaries",
+      "theme": {
+        "title": "Late-Night Texting",
+        "context": "At midnight, Sam's friend Jordan kept texting about a game. Exhausted but caring, Sam waited until morning and said, \"I feel really tired when I get texts after 11 PM because it keeps me awake.\" Jordan shared that late-night texting helped with his anxiety. Together they agreed Jordan would text earlier or save longer messages for the next day. Both friends felt heard and respected.",
+        "mediaUrl": "http://localhost:3000/media/m_1_1.png",
+        "mediaType": "image",
+        "question": "How could you use your words to respect both your needs and your friend's feelings in a situation like this?"
+      },
+      "progress": 50,
+      "concepts": [
+        {
+          "id": 1,
+          "title": "Expressing Feelings Clearly",
+          "completed": true
+        },
+        {
+          "id": 2,
+          "title": "Listening Well and Respecting Boundaries",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Healthy vs. Unhealthy Relationships",
+      "theme": {
+        "title": "A Tale of Two Relationships",
+        "context": "Aisha notices her two friends experiencing very different relationships. Emily and Kai talk things out calmly, trust each other, and support each other's independence. Zoe and Ryan, however, show control and fear—Zoe cancels plans, feels pressured to respond instantly, and becomes anxious when Ryan blames or intimidates her. These differences help Aisha see what healthy and unhealthy relationships look like in real life.",
+        "mediaUrl": "http://localhost:3000/media/default.png",
+        "mediaType": "image",
+        "question": "How do trust, independence, and safety change the way a relationship feels?"
+      },
+      "progress": 0,
+      "concepts": [
+        {
+          "id": 3,
+          "title": "Trust, Respect, and Independence",
+          "completed": false
+        },
+        {
+          "id": 4,
+          "title": "Safety, Green Flags, and Red Flags",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

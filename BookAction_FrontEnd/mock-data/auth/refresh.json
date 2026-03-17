@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "message": "Token refreshed successfully",
+  "data": {
+    "newAccessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJzdHVkZW50QGV4YW1wbGUuY29tIiwidXNlcm5hbWUiOiJkZW1vX3N0dWRlbnQiLCJyb2xlIjoiU1RVREVOVCIsImlhdCI6MTc0MTc4MDkwMCwiZXhwIjoxNzQxNzgxODAwfQ.mock_refreshed_signature"
+  }
+}

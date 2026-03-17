@@ -1,0 +1,15 @@
+{
+  "conceptMedals": [
+    {
+      "conceptId": 1,
+      "tier": "GOLD",
+      "accuracy": 1.0
+    },
+    {
+      "conceptId": 2,
+      "tier": "NONE",
+      "accuracy": 0.67
+    }
+  ],
+  "moduleMedals": []
+}

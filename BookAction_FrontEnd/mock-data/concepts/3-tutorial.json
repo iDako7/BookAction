@@ -1,0 +1,15 @@
+{
+  "title": "Trust, Respect, and Independence",
+  "definition": "Healthy relationships are built on mutual respect, trust, and the freedom for each person to have their own friends, hobbies, and choices.",
+  "whyItWorks": "When both people trust each other and respect boundaries, the relationship feels balanced instead of controlling, and each person can be honest without fear.",
+  "tutorial": {
+    "goodExample": {
+      "story": "Emily and Kai sometimes disagree, but they talk calmly and listen. When Emily wants time with friends or alone, Kai encourages her and trusts her choices. Their trust and respect help both of them feel confident and free.",
+      "mediaUrl": "http://localhost:3000/media/default.png"
+    },
+    "badExample": {
+      "story": "Ryan checks Zoe's phone, expects instant replies, and gets upset when she spends time with friends. He blames her for his anger and says things like \"You made me do that.\" Zoe feels anxious, watched, and less independent over time.",
+      "mediaUrl": "http://localhost:3000/media/default.png"
+    }
+  }
+}

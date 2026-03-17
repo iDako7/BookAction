@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": 6,
+      "orderIndex": 1,
+      "question": "Which situation shows emotional safety?",
+      "questionType": "single_choice",
+      "mediaUrl": "http://localhost:3000/media/default.png",
+      "options": [
+        "Being afraid to speak up during disagreements",
+        "Feeling comfortable sharing your feelings",
+        "Being pressured to do something you don't want to do",
+        "Being yelled at during arguments"
+      ],
+      "correctOptionIndex": [1],
+      "explanation": "Emotional safety means you can share your thoughts and feelings without fear of being attacked or punished."
+    },
+    {
+      "id": 7,
+      "orderIndex": 2,
+      "question": "Which of these are red flags in a relationship?",
+      "questionType": "multiple_choice",
+      "mediaUrl": "http://localhost:3000/media/default.png",
+      "options": [
+        "Isolation from friends",
+        "Extreme jealousy",
+        "Calm problem-solving together",
+        "Deflecting responsibility for harmful behavior"
+      ],
+      "correctOptionIndex": [0, 1, 3],
+      "explanation": "Isolation, extreme jealousy, and blaming others for hurtful actions are warning signs of unhealthy or abusive dynamics."
+    }
+  ]
+}

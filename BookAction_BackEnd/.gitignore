@@ -1,0 +1,20 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
+dist
+coverage/
+tmp/
+
+# UAT test artifacts
+public/media/courses/
+public/media/archive/
+__tests__/e2e/uat-report.html
+course content/
+
+# mac file
+.DS_Store
+
+# QA reports
+qa-report.md

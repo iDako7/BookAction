@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "message": "login successful",
+  "data": {
+    "user": {
+      "id": 2,
+      "email": "teacher@example.com",
+      "username": "demo_teacher",
+      "role": "TEACHER",
+      "isActive": true,
+      "createdAt": "2026-03-01T00:00:00.000Z"
+    },
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJ0ZWFjaGVyQGV4YW1wbGUuY29tIiwidXNlcm5hbWUiOiJkZW1vX3RlYWNoZXIiLCJyb2xlIjoiVEVBQ0hFUiIsImlhdCI6MTc0MTc4MDgwMCwiZXhwIjoxNzQxNzgxNzAwfQ.mock_signature_not_valid"
+  }
+}

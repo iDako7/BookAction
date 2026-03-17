@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": 4,
+      "orderIndex": 1,
+      "question": "Which behavior best shows trust and respect?",
+      "questionType": "single_choice",
+      "mediaUrl": "http://localhost:3000/media/default.png",
+      "options": [
+        "Checking a partner's phone to see who they talk to",
+        "Encouraging a partner to spend time with their friends",
+        "Blaming a partner for your own anger",
+        "Raising your voice to \"win\" an argument"
+      ],
+      "correctOptionIndex": [1],
+      "explanation": "Encouraging independence and friendships shows trust and respect for the other person's choices."
+    },
+    {
+      "id": 5,
+      "orderIndex": 2,
+      "question": "Which example shows respect for someone's boundaries?",
+      "questionType": "single_choice",
+      "mediaUrl": "http://localhost:3000/media/default.png",
+      "options": [
+        "Pressuring someone to always reply right away",
+        "Expecting to know their passwords",
+        "Supporting their need for personal time",
+        "Getting angry when they spend time with friends"
+      ],
+      "correctOptionIndex": [2],
+      "explanation": "Respecting someone's personal time and space is a clear sign of healthy boundaries and trust."
+    }
+  ]
+}

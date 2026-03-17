@@ -1,0 +1,375 @@
+(node:98068) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+  console.log
+    
+      ✓ Draft created: id=1731
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:485:15)
+
+  console.log
+    
+    --- GENERATED COURSE STRUCTURE ---
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:514:15)
+
+  console.log
+    {
+      "theme": {
+        "title": "Understanding Types of Touch and Consent",
+        "context": "Students learn about different types of touch in relationships, how to communicate consent, and explore individual rights and identities. They differentiate between romantic and non-romantic relationships, recognizing healthy vs. unhealthy interactions.",
+        "media_prompt": "a classroom where students are engaged in discussions about relationships, surrounded by posters with relationship terms and images of polar bears creating similar/different body language for contrast"
+      },
+      "title": "Unit 6: Relationships",
+      "concepts": [
+        {
+          "title": "Healthy Relationships and Touch",
+          "quizzes": [
+            {
+              "options": [
+                "A gentle hug between friends with consent",
+                "Forcing a hug when the other person clearly discomforted",
+                "Grabbing someone's arm out of anger",
+                "Physical harm causing injuries"
+              ],
+              "question": "Which type of touch is healthy in a relationship?",
+              "explanation": "The gentle hug is consensual and affirming while others involve coercion, force, and harm.",
+              "order_index": 0,
+              "correct_option_index": 0
+            },
+            {
+              "options": [
+                "Loud yelling at a partner",
+                "Speaking kindly in a calm voice",
+                "Holding hands with willingness",
+                "Hugging after seeking permission"
+              ],
+              "question": "What is a sign of unhealthy behavior in a relationship?",
+              "explanation": "Loud yelling is a form of emotional abuse and can make one feel unsafe or denigrated. Other options depict healthy or respectful actions.",
+              "order_index": 1,
+              "correct_option_index": 0
+            }
+          ],
+          "summaries": [
+            {
+              "content": "Healthy relationships involve mutual respect, communication, and consensual touches. Both parties should feel safe and joyous. Never force any action against the will of another. Always ask for consent before touching.",
+              "order_index": 0
+            }
+          ],
+          "tutorials": [
+            {
+              "bad_story": "Jordan forces a hug on Casey who clearly didn't want it. Casey is uncomfortable and steps back awkwardly.",
+              "good_story": "Two friends, Alex and Taylor, are hanging out and laughing as they discuss their plans for the weekend. Alex gives Taylor a gentle hug. It’s clear they are舒适的 and the touch is consensual.",
+              "order_index": 0,
+              "bad_media_prompt": "Jordan with arms stretched towards Casey who is stepping back with a tense face showing discomfort.",
+              "good_media_prompt": "Alex and Taylor sitting on a park bench, sharing a moment with smiles on their faces after a friendly hug."
+            }
+          ],
+          "definition": "Healthy relationships are built on respect, communication, and consent where all kinds of touches are safe and desirable to both parties.",
+          "order_index": 0,
+          "why_it_works": "Understanding healthy relationships and touch helps in recognizing unsafe behaviors, ensuring safety, mutual respect, and reducing harm."
+        }
+      ]
+    }
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:515:15)
+
+  console.log
+    
+      Content relevance: 5/6 terms matched
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:536:15)
+
+  console.log
+      Matched: relationship, communication, consent, respect, healthy
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:539:15)
+
+  console.log
+    
+    --- GENERATED IMAGES ---
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:572:15)
+
+  console.log
+    {
+      "theme": "/media/courses/1731/theme.png",
+      "concept-0-good": "/media/courses/1731/concept-0-good.png",
+      "concept-0-bad": "/media/courses/1731/concept-0-bad.png"
+    }
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:573:15)
+
+  console.log
+    
+      ✓ Published: moduleId=570
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:633:15)
+
+  console.log
+    
+    --- PUBLISHED MODULE SUMMARY ---
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:691:15)
+
+  console.log
+      Module: "Unit 6: Relationships (edited)" (id=570)
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:692:15)
+
+  console.log
+      Concepts: 1
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:693:15)
+
+  console.log
+        - "Healthy Relationships and Touch" → 1 tutorials, 2 quizzes
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:695:17)
+
+  console.log
+    
+      Embeddings: 5 rows for 1 concepts
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:720:15)
+
+  console.log
+    
+    --- PRACTICE QUESTIONS (VISUAL) ---
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:841:15)
+
+  console.log
+      Q1: In a healthy relationship, what is the most important factor to consider before any touch occurs?
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:844:17)
+
+  console.log
+        [ ] The type of touch
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [✓] Consent from all parties involved
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [ ] The time of the day
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        Explanation: Consent is crucial in any healthy relationship, ensuring that all touches are mutually agreed upon and safe.
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:849:17)
+
+  console.log
+      Q2: Which scenario best illustrates a healthy interaction involving touch between friends Alex and Taylor?
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:844:17)
+
+  console.log
+        [ ] Alex gives Taylor a surprise hug without asking
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [✓] Alex asks Taylor if they are okay with a hug, and Taylor agrees
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [ ] Taylor avoids Alex because they do not like physical contact
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        Explanation: Asking for and receiving consent before touching is a key aspect of a healthy relationship, as shown in the correct option.
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:849:17)
+
+  console.log
+      Q3: What should friends do if one of them feels uncomfortable with a certain type of touch?
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:844:17)
+
+  console.log
+        [ ] Continue the touch to get comfortable eventually
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [✓] Respect the friend's boundaries and avoid that touch
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [ ] Ignore the discomfort as it is probably not significant
+
+      at __tests__/e2e/uat-ai-layer.test.ts:847:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        Explanation: Respecting each other's boundaries and feelings is essential in maintaining a healthy relationship and ensuring mutual respect and safety.
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:849:17)
+
+  console.log
+    
+    --- CONTENT RELEVANCE REPORT ---
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:879:15)
+
+  console.log
+      Practice questions matched 5/10 course terms
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:880:15)
+
+  console.log
+      Matched: relationship, consent, respect, healthy, feeling
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:883:15)
+
+  console.log
+      Ratio: 50%
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:884:15)
+
+  console.log
+    
+      Cache timing: original ~8409ms, cached ~7ms
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:916:15)
+
+  console.log
+    
+    --- PRACTICE QUESTIONS (SCENARIO) ---
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:958:15)
+
+  console.log
+      Q1: In a healthy relationship, what is the most important factor to ensure that a touch is appropriate?
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:961:17)
+
+  console.log
+        [ ] The touch feels good
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [✓] Both parties give clear consent
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [ ] The touch is casual and friendly
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        Explanation: In a healthy relationship, ensuring that both parties give clear consent is the most important factor. This respects personal boundaries and maintains mutual respect.
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:966:17)
+
+  console.log
+      Q2: Which of the following scenarios best illustrates a healthy relationship and touch?
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:961:17)
+
+  console.log
+        [ ] Alex feels uncomfortable when Jamie puts an arm around them but doesn't say anything
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [✓] Taylor gives Alex a gentle hug after asking if it's okay, and Alex smiles
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [ ] Jordan playfully pushes Casey without asking
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        Explanation: Taylor asking Alex if it's okay to give a hug and Alex smiling in response shows mutual respect and consent, which is essential in a healthy relationship.
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:966:17)
+
+  console.log
+      Q3: Why is it important to ask for consent before touching someone in a relationship?
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:961:17)
+
+  console.log
+        [ ] To avoid legal consequences
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [✓] To ensure both parties feel safe and respected
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        [ ] To make the touch more intimate
+
+      at __tests__/e2e/uat-ai-layer.test.ts:964:19
+          at Array.forEach (<anonymous>)
+
+  console.log
+        Explanation: Asking for consent ensures that both parties feel safe and respected, which is crucial for maintaining a healthy and positive relationship.
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:966:17)
+
+  console.log
+    
+      📄 HTML report written to: /Users/dako/Documents/200-MyProject/BookAction/BookAction_BackEnd/__tests__/e2e/uat-report.html
+
+      at Object.<anonymous> (__tests__/e2e/uat-ai-layer.test.ts:328:15)
+
+(node:98068) Warning: `--localstorage-file` was provided without a valid path
+PASS __tests__/e2e/uat-ai-layer.test.ts (84.502 s)
+  UAT AI Layer: Teacher → Student E2E
+    ✓ T1: Upload PDF — creates draft (31 ms)
+    ✓ T2: AI Vision Generate — extracts course structure (25826 ms)
+    ✓ T3: Content Quality — structure contains relationship terms (5 ms)
+    ✓ T4: Generate Images — produces image URLs (25455 ms)
+    ✓ T5: Regenerate Image — theme URL changes (7140 ms)
+    ✓ T6: Edit Draft — appends (edited) to title (12 ms)
+    ✓ T7: Publish — creates module from IMAGES_READY draft (6198 ms)
+    ✓ V1: Module appears in overview (51 ms)
+    ✓ V2: Full structure in DB — concepts, tutorials, quizzes, summaries (19 ms)
+    ✓ V3: Auto-embeddings created (20 ms)
+    ✓ V4: Image URLs stored in DB (5 ms)
+    ✓ S1: Get learning style questions (3 ms)
+    ✓ S2: Submit VISUAL learning style (13 ms)
+    ✓ S3: Generate practice questions for concept (8389 ms)
+    ✓ S4: Structural validation of practice questions (10 ms)
+    ✓ S5: Content relevance (soft assertion) (2 ms)
+    ✓ S6: Cache hit — same response, faster (9 ms)
+    ✓ S7: Different style — SCENARIO practice (9929 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       18 passed, 18 total
+Snapshots:   0 total
+Time:        84.672 s
+Ran all test suites matching __tests__/e2e/uat-ai-layer.test.ts.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

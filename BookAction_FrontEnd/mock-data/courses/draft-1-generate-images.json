@@ -1,0 +1,10 @@
+{
+  "status": "IMAGES_READY",
+  "images": {
+    "theme": "http://localhost:3000/media/generated/draft-1-theme.png",
+    "concept-0-good": "http://localhost:3000/media/generated/draft-1-c0-good.png",
+    "concept-0-bad": "http://localhost:3000/media/generated/draft-1-c0-bad.png",
+    "concept-1-good": "http://localhost:3000/media/generated/draft-1-c1-good.png",
+    "concept-1-bad": "http://localhost:3000/media/generated/draft-1-c1-bad.png"
+  }
+}

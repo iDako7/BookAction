@@ -1,0 +1,15 @@
+{
+  "title": "Listening Well and Respecting Boundaries",
+  "definition": "Active listening means giving someone your full attention and trying to understand their point of view. Respecting boundaries means accepting their limits and \"no\" without pressure or guilt.",
+  "whyItWorks": "When people feel listened to and know their boundaries will be respected, they are more likely to trust you, share honestly, and stay in healthy relationships.",
+  "tutorial": {
+    "goodExample": {
+      "story": "When Alex shared worries about an upcoming test, Jamie put down their phone, made eye contact, and said, \"So you're nervous because you missed last week's classes? That makes sense\u2014want to review together?\" Later, when friends pressured Lee to skip class, Lee said, \"No thanks, I need to keep my attendance up. You all have fun though!\" Their friends accepted the boundary, and both Alex and Lee felt respected.",
+      "mediaUrl": "http://localhost:3000/media/m_1_5.png"
+    },
+    "badExample": {
+      "story": "Emma tried to explain why she felt left out, but Kate kept scrolling social media and changed the subject to her own weekend. In another situation, Casey felt unsafe sharing their phone password, but gave in after their partner insisted. Emma felt ignored, and Casey felt their boundary had been crossed.",
+      "mediaUrl": "http://localhost:3000/media/m_1_6.png"
+    }
+  }
+}

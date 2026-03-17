@@ -1,0 +1,8 @@
+{
+  "draftId": 2,
+  "title": "New Course Upload",
+  "sourceType": "pdf",
+  "sourceFiles": {
+    "slides": { "name": "slides.pdf", "size": 2048000 }
+  }
+}

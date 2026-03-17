@@ -1,0 +1,336 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ====== Database for Learning ======
+
+// === 1. model related to module directly === 
+// In each module, we have one theme, 1-n concepts, 1-n reflections.
+model Module {
+  id           Int      @id @default(autoincrement())
+  title        String
+  description  String
+  order_index  Int      // to allow us arrange order
+  created_at   DateTime @default(now()) // DateTime + now() stores a Postgres timestamp automatically
+  is_published Boolean  @default(true)
+  created_by   Int?
+
+  // define relations with other data sets
+  theme       Theme?
+  concepts    Concept[]
+  reflections Reflection[]
+  medals      User_module_medal[]
+}
+
+model Theme {
+  id         Int      @id @default(autoincrement())
+
+  // relationship with Module
+  module     Module   @relation(fields:[module_id], references: [id])
+  module_id  Int      @unique // unique mean unique to model Module, it's a 1:1 relationship
+
+  // actual data
+  title      String
+  context    String   @db.Text
+  media_url  String   @db.Text
+  media_type String
+  question   String   @db.Text
+  created_at DateTime @default(now())
+}
+
+model Concept {
+  id          Int     @id @default(autoincrement())
+
+  // relationship with Module
+  module      Module @relation(fields:[module_id], references: [id], onDelete: Restrict)
+  module_id   Int
+
+  // relationship with sub-module
+  // 1 concept has n tutorials, 1 summary, n quizzes, n user progress
+  tutorials Tutorial[]
+  summary Summary?
+  quizzes Quiz[]
+  User_concept_progress User_concept_progress[]
+  medals User_concept_medal[]
+  embeddings Concept_embedding[]
+
+  // actual data
+  order_index Int
+  title String
+  definition String @db.Text
+  why_it_works String @db.Text
+  created_at  DateTime @default(now())
+
+  @@index([module_id])
+}
+
+model Concept_embedding {
+  id         Int      @id @default(autoincrement())
+  concept_id Int
+  chunk_type String
+  content    String   @db.Text
+  embedding  Unsupported("vector(1536)")?
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+  concept    Concept  @relation(fields: [concept_id], references: [id], onDelete: Cascade)
+
+  @@unique([concept_id, chunk_type])
+  @@index([concept_id])
+  @@map("concept_embeddings")
+}
+
+model Reflection {
+  id Int @id @default(autoincrement())
+
+  // relationship with Module
+  user User @relation(fields: [user_id], references: [id])
+  module     Module   @relation(fields:[module_id], references: [id])
+  module_id  Int      
+
+  // actual data
+  order_index Int
+  user_id     Int
+  module_summary String @db.Text
+  module_summary_media_url String @db.Text
+  learning_advice String @db.Text
+  created_at  DateTime @default(now())
+  
+  // Add relation to User_response
+  user_responses User_response[]
+}
+
+// === 2. concept related to concept directly === 
+
+model Tutorial {
+  id Int @id @default(autoincrement())
+  concept Concept @relation(fields:[concept_id], references: [id])
+  concept_id Int
+  order_index Int
+  good_story String @db.Text
+  good_media_url String @db.Text
+  bad_story String @db.Text
+  bad_media_url String @db.Text
+  created_at  DateTime @default(now())
+}
+
+model Quiz {
+  id Int @id @default(autoincrement())
+  concept Concept @relation(fields:[concept_id], references: [id])
+  concept_id Int
+
+  order_index Int
+  question String @db.Text
+  question_type String
+  media_url String @db.Text
+  options Json @db.JsonB
+  correct_option_index Int[]
+  explanation String @db.Text
+  created_at  DateTime @default(now())
+  
+  // Add relation to User_response
+  user_responses User_response[]
+}
+
+model Summary {
+  id Int @id @default(autoincrement())
+  concept Concept @relation(fields:[concept_id], references: [id])
+  concept_id Int @unique
+
+  order_index Int
+  summary_content String @db.Text
+  next_chapter_intro String @db.Text
+  created_at  DateTime @default(now())
+}
+
+// ============ user data ==========
+// the enum of the role of user
+enum UserRole {
+  STUDENT
+  TEACHER
+  ADMIN
+}
+
+enum MedalTier {
+  NONE
+  BRONZE
+  SILVER
+  GOLD
+}
+
+// user's info
+model User {
+  // @id set the id as the default index, @default set the default value
+  id Int @id @default(autoincrement())
+  email String @unique
+  username String @unique
+  password_hash String
+
+  role UserRole @default(STUDENT) // student, teacher, admin
+  is_active Boolean @default(true)
+  last_login DateTime? 
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt // Automatically updates timestamp on any record change
+
+  // relations: each user has multiple tokens, concept progress records, responses, and module reflections
+  concept_progress User_concept_progress[]
+  response User_response[]
+  refresh_tokens RefreshToken[]
+  module_reflections Reflection[]
+  concept_medals User_concept_medal[]
+  module_medals User_module_medal[]
+  learning_profile User_learning_profile?
+  course_drafts Course_draft[]
+
+  // @@index set the additional index for faster lookups, otherwise we need to scan the whole DB to look for it
+  @@index([email])
+  @@index([username])
+}
+
+// For refresh tokens
+model RefreshToken {
+  id Int @id @default(autoincrement())
+  token String @unique
+  user User @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  user_id Int 
+  expires_at DateTime
+  created_at DateTime @default(now())
+
+  @@index([token])
+  @@index([user_id])
+}
+
+// user's progress in concept
+model User_concept_progress {
+  id Int @id @default(autoincrement()) 
+  // relationship with concept
+  concept Concept @relation(fields:[concept_id], references: [id], onDelete: Cascade)
+  concept_id Int
+  
+  user User @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  user_id Int 
+  completed Boolean
+  time_spent Int
+  completed_at DateTime?
+  created_at  DateTime @default(now())
+  
+  @@unique([concept_id, user_id])
+  @@index([user_id])
+}
+
+// user response related to quiz, reflection
+model User_response {
+  id Int @id @default(autoincrement())
+
+  // relationship with other model - make these optional
+  user User @relation(fields: [user_id], references: [id])
+  quiz Quiz? @relation(fields:[quiz_id], references: [id])
+  quiz_id Int?
+
+  reflection Reflection? @relation(fields:[reflection_id], references: [id])
+  reflection_id Int?
+
+  // actual data
+  user_id Int
+  created_at  DateTime @default(now())
+  response_type String // e.g., "quiz" or "reflection"
+  text_answer String? @db.Text // currently, store reflection response
+  answer Json? @db.JsonB // currently, store answer of quiz
+  is_correct Boolean?
+  time_spent Int?
+
+  // Multiple submissions allowed - track complete history
+  @@index([quiz_id, user_id])
+  @@index([reflection_id, user_id])
+}
+
+// ============ AI + Learning Style ==========
+
+enum LearningStyle {
+  VISUAL
+  VERBAL
+  SCENARIO
+}
+
+model User_learning_profile {
+  id             Int           @id @default(autoincrement())
+  user           User          @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  user_id        Int           @unique
+  primary_style  LearningStyle
+  style_scores   Json
+  quiz_responses Json
+  created_at     DateTime      @default(now())
+  updated_at     DateTime      @updatedAt
+}
+
+model Course_draft {
+  id                  Int      @id @default(autoincrement())
+  teacher             User     @relation(fields: [teacher_id], references: [id])
+  teacher_id          Int
+  title               String
+  source_content      String   @db.Text
+  source_type         String
+  source_files        Json?    @db.JsonB
+  status              String   @default("DRAFT")
+  generated_json      Json?    @db.JsonB
+  edited_json         Json?    @db.JsonB
+  generated_images    Json?    @db.JsonB
+  published_module_id Int?
+  created_at          DateTime @default(now())
+  updated_at          DateTime @updatedAt
+
+  @@index([teacher_id])
+}
+
+model AI_practice_cache {
+  id                Int           @id @default(autoincrement())
+  concept_id        Int
+  learning_style    LearningStyle
+  generated_content Json
+  expires_at        DateTime
+  created_at        DateTime      @default(now())
+
+  @@unique([concept_id, learning_style])
+}
+
+// ============ medal system ==========
+
+model User_concept_medal {
+  id         Int       @id @default(autoincrement())
+  user       User      @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  user_id    Int
+  concept    Concept   @relation(fields: [concept_id], references: [id], onDelete: Cascade)
+  concept_id Int
+  tier       MedalTier
+  accuracy   Float
+  created_at DateTime  @default(now())
+  updated_at DateTime  @updatedAt
+
+  @@unique([user_id, concept_id])
+  @@index([user_id])
+}
+
+model User_module_medal {
+  id         Int       @id @default(autoincrement())
+  user       User      @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  user_id    Int
+  module     Module    @relation(fields: [module_id], references: [id], onDelete: Cascade)
+  module_id  Int
+  tier       MedalTier
+  accuracy   Float
+  created_at DateTime  @default(now())
+  updated_at DateTime  @updatedAt
+
+  @@unique([user_id, module_id])
+  @@index([user_id])
+}

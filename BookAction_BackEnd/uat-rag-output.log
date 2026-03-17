@@ -1,0 +1,133 @@
+(node:40597) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+  console.log
+    
+      ✓ Draft created: id=1319
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:398:15)
+
+  console.log
+      ✓ Course structure generated
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:414:15)
+
+  console.log
+      ✓ Images generated
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:430:15)
+
+  console.log
+      ✓ Published: moduleId=419, concepts=571
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:472:15)
+
+  console.log
+    
+      ✓ Embedding counts: Non-romantic Touch=5
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:545:15)
+
+  console.log
+      ✓ Relevant query "Non-romantic Touch" → top distance 0.2046
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:596:15)
+
+  console.log
+      ✓ Unrelated distance (0.9356) > relevant distance (0.2046)
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:660:17)
+
+  console.log
+      ⚠ Skipping: only 1 concept available
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:682:17)
+
+  console.log
+      ⚠ Skipping: only 1 concept available
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:752:17)
+
+  console.log
+    
+      ✓ RAG practice generated (2 questions)
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:829:15)
+
+  console.log
+      ✓ Non-RAG practice generated (3 questions, fallback path)
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:870:15)
+
+  console.log
+      ✓ RAG relevance (30%) ≥ non-RAG (20%)
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:925:17)
+
+  console.log
+      RAG matched: consent, respect, partner
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:936:15)
+
+  console.log
+      Non-RAG matched: emotion, feeling
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:939:15)
+
+  console.log
+    
+      ✓ Deleted all embeddings (count=0 verified)
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:975:15)
+
+  console.log
+    Processing module 419
+
+      at runBackfill (scripts/embedBackfill.ts:36:15)
+
+  console.log
+      ✓ Module 419 complete
+
+      at runBackfill (scripts/embedBackfill.ts:39:17)
+
+  console.log
+      ✓ Backfill restored 5 embeddings
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:1010:15)
+
+  console.log
+      ✓ Practice generation works with backfilled embeddings (3 valid questions)
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:1048:15)
+
+  console.log
+    
+      📄 RAG report written to: /Users/dako/Documents/200-MyProject/BookAction/BookAction_BackEnd/__tests__/e2e/uat-rag-report.md
+
+      at Object.<anonymous> (__tests__/e2e/uat-rag.test.ts:274:15)
+
+(node:40597) Warning: `--localstorage-file` was provided without a valid path
+PASS __tests__/e2e/uat-rag.test.ts (84.641 s)
+  UAT RAG Pipeline: Embedding & Retrieval E2E
+    ✓ R0.1: Upload PDF — creates draft (28 ms)
+    ✓ R0.2: AI Vision Generate — extracts course structure (24565 ms)
+    ✓ R0.3: Generate Images (25652 ms)
+    ✓ R0.4: Publish — creates module with embeddings (2195 ms)
+    ✓ R0.5: Submit VISUAL learning style for student (28 ms)
+    ✓ R1.1: Each concept has ≥2 embedding chunks (3 ms)
+    ✓ R1.2: Relevant query returns close-distance chunks (408 ms)
+    ✓ R1.3: Unrelated query returns higher distances (267 ms)
+    ✓ R2.1: Unfiltered query returns multiple concepts; filtered query returns only target (5 ms)
+    ✓ R2.2: Filtered query for second concept returns only second concept rows (2 ms)
+    ✓ R3.1: Generate practice with RAG (embeddings present) (8415 ms)
+    ✓ R3.2: Delete embeddings+cache → generate practice via fallback path (8554 ms)
+    ✓ R3.3: Compare RAG vs non-RAG relevance (7 ms)
+    ✓ R4.1: Delete ALL embeddings for all concepts — verify count = 0 (11 ms)
+    ✓ R4.2: Backfill recreates embeddings (2322 ms)
+    ✓ R4.3: Practice generation works with backfilled embeddings (10898 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       16 passed, 16 total
+Snapshots:   0 total
+Time:        84.826 s, estimated 93 s
+Ran all test suites matching __tests__/e2e/uat-rag.test.ts.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

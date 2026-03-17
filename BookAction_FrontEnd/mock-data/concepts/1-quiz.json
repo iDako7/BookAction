@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "orderIndex": 1,
+      "question": "Your friend keeps interrupting you. Which is the best \"I\" statement?",
+      "questionType": "single_choice",
+      "mediaUrl": "http://localhost:3000/media/m_1_4.png",
+      "options": [
+        "You never let me finish talking!",
+        "I feel frustrated when I'm interrupted because I lose my train of thought.",
+        "Stop being so rude all the time.",
+        "Why can't you just listen for once?"
+      ],
+      "correctOptionIndex": [1],
+      "explanation": "This option follows the \"I feel [emotion] when [situation] because [reason]\" pattern and focuses on your experience instead of attacking the other person."
+    },
+    {
+      "id": 2,
+      "orderIndex": 2,
+      "question": "Which actions do NOT help calm strong emotions before you speak?",
+      "questionType": "multiple_choice",
+      "mediaUrl": "http://localhost:3000/media/m_1_5.png",
+      "options": [
+        "Ignoring your feelings",
+        "Naming and acknowledging your emotions",
+        "Blaming others for how you feel",
+        "Keeping feelings bottled up"
+      ],
+      "correctOptionIndex": [0, 2, 3],
+      "explanation": "Ignoring feelings, blaming others, and bottling emotions up tend to increase stress. Naming emotions is what helps the brain start to calm down."
+    }
+  ]
+}

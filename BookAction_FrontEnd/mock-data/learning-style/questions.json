@@ -1,0 +1,66 @@
+[
+  {
+    "question": "When learning a new skill, you prefer to:",
+    "options": [
+      "Watch a demonstration or diagram",
+      "Read instructions or listen to an explanation",
+      "Try it out with a real-life example"
+    ]
+  },
+  {
+    "question": "When you need to remember information, you:",
+    "options": [
+      "Draw a diagram or mind map",
+      "Write notes or repeat it aloud",
+      "Connect it to a situation you've experienced"
+    ]
+  },
+  {
+    "question": "In a class or workshop, you learn best from:",
+    "options": [
+      "Slides, charts, and visual displays",
+      "Lectures and detailed explanations",
+      "Case studies and hands-on activities"
+    ]
+  },
+  {
+    "question": "When solving a problem, you tend to:",
+    "options": [
+      "Sketch it out or visualize the solution",
+      "Talk through the logic step-by-step",
+      "Think of a similar real-world situation"
+    ]
+  },
+  {
+    "question": "When reading a textbook, you find it helpful to:",
+    "options": [
+      "Focus on diagrams, images, and graphs",
+      "Highlight key phrases and definitions",
+      "Look for examples and application stories"
+    ]
+  },
+  {
+    "question": "You recall a presentation best when it includes:",
+    "options": [
+      "Charts, graphs, and visual aids",
+      "A structured verbal walkthrough",
+      "A case study or story"
+    ]
+  },
+  {
+    "question": "When giving directions, you prefer to:",
+    "options": [
+      "Draw a map or show on a screen",
+      "Describe each turn verbally",
+      "Give a landmark-based story route"
+    ]
+  },
+  {
+    "question": "When something isn't working, you first:",
+    "options": [
+      "Look for a visual guide or schematic",
+      "Search for written documentation",
+      "Think about a time you fixed something similar"
+    ]
+  }
+]

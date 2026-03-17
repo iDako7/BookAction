@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "user": {
+      "id": 1,
+      "email": "student@example.com",
+      "username": "demo_student",
+      "role": "STUDENT",
+      "isActive": true,
+      "createdAt": "2026-03-01T00:00:00.000Z"
+    }
+  }
+}

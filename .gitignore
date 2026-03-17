@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Prisma generated client
+generated/prisma/
+
+# Private docs (not for public repo)
+private/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.pem
+
+# Claude Code machine-specific
+.claude/settings.local.json
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+.pnpm-debug.log*
+
+# Backend artifacts
+BookAction_BackEnd/tmp/
+BookAction_BackEnd/public/media/courses/
+BookAction_BackEnd/public/media/archive/
+BookAction_BackEnd/course content/
+
+# Frontend artifacts
+BookAction_FrontEnd/.vercel/
+BookAction_FrontEnd/.pnp
+BookAction_FrontEnd/.pnp.*
+
+# QA reports
+qa-report.md
+qa-screenshots/
+
+# UAT artifacts
+__tests__/e2e/uat-report.html

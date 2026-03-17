@@ -1,0 +1,15 @@
+{
+  "title": "Expressing Feelings Clearly",
+  "definition": "You can express your feelings clearly by first noticing what you feel and then using simple \"I\" statements to explain the situation and why it matters to you.",
+  "whyItWorks": "Naming your emotions and using \"I feel\" instead of blame helps calm strong feelings, reduces defensiveness, and makes it easier for others to understand you.",
+  "tutorial": {
+    "goodExample": {
+      "story": "Maya felt upset when her sister took her headphones without asking. She paused, took a breath, and said: \"I feel frustrated when my things are taken without permission because I needed them this morning. Can you please ask next time?\" Her sister apologized and agreed to check first.",
+      "mediaUrl": "http://localhost:3000/media/m_1_2.png"
+    },
+    "badExample": {
+      "story": "When Jordan's presentation was criticized, he immediately snapped, \"You're so unfair! You think you're perfect!\" and stormed out. Later, he wished he had named his feelings and explained why the feedback hurt instead of attacking the other person.",
+      "mediaUrl": "http://localhost:3000/media/m_1_3.png"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "id": 3,
+      "orderIndex": 1,
+      "question": "Which of these behaviors do NOT show active listening?",
+      "questionType": "multiple_choice",
+      "mediaUrl": "http://localhost:3000/media/m_1_7.png",
+      "options": [
+        "Planning your response while they talk",
+        "Checking your phone occasionally",
+        "Paraphrasing what they said to confirm understanding",
+        "Changing the subject to something that happened to you"
+      ],
+      "correctOptionIndex": [0, 1, 3],
+      "explanation": "Paraphrasing shows real listening. Planning your reply, checking your phone, or switching the topic back to yourself all pull attention away from the speaker."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "question": "Sam wants to tell their roommate that loud music at night makes it hard to sleep. Which response uses the 'I feel' pattern correctly?",
+      "options": [
+        "I feel tired when the music is loud at night because I can't fall asleep.",
+        "You're so inconsiderate with your music.",
+        "Can you just stop playing music?"
+      ],
+      "correct_option_index": 0,
+      "explanation": "This response names the emotion (tired), identifies the situation (loud music at night), and explains the impact (can't fall asleep) without blaming the other person."
+    },
+    {
+      "question": "Why is it helpful to pause before responding when you feel angry?",
+      "options": [
+        "It gives you time to think of a better insult.",
+        "It allows your brain to move from reactive emotions to clearer thinking.",
+        "It makes the other person feel guilty for upsetting you."
+      ],
+      "correct_option_index": 1,
+      "explanation": "Pausing helps shift from the emotional reaction to the rational part of your brain, making it easier to respond thoughtfully instead of saying something you might regret."
+    },
+    {
+      "question": "A classmate criticizes your project in front of others. What would be the most effective first step?",
+      "options": [
+        "Criticize their project back to make it fair.",
+        "Take a breath and name what you're feeling before responding.",
+        "Walk away and never speak to them again."
+      ],
+      "correct_option_index": 1,
+      "explanation": "Naming your emotion (embarrassed, frustrated) helps you stay calm and choose a response that addresses the situation rather than escalating it."
+    }
+  ]
+}
